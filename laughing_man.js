@@ -20,7 +20,7 @@ for(let i = 0; i<SQUARE_COUNT; i++){
     square.style.top = "175px";
     box.appendChild(square);
 }
-
+ 
 Array.from(box.children).forEach(
     (element) =>{
         let dx = SPEED *(Math.random()*2-1);
